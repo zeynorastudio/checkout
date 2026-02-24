@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #F5EFE6;
+  --ink: #111111;
+  --gold-light: #D4AF37;
+  --gold: #B8860B;
+  --gold-dark: #8B6914;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+}
